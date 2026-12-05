@@ -70,6 +70,7 @@ ${special.map((t) => `<div class="prix pointille"><span>${nomCourt(t.massage)} �
 <div class="contact">${ico('instagram')}<div><b>@massage_sushumna_orleans</b><span>Par message privé</span></div></div>
 <div class="contact">${ico('lieu')}<div><b>Studio Sushumna</b><span>4 cours Victor Hugo, 45100 Orléans</span></div></div>
 <div class="qrs"><figure><img src="${url('graphisme/assets/qr-site-or.png')}"><figcaption>Le site</figcaption></figure>
+<figure><img src="${url('graphisme/assets/qr-whatsapp-or.png')}"><figcaption>WhatsApp</figcaption></figure>
 <figure><img src="${url('graphisme/assets/qr-instagram-or.png')}"><figcaption>Instagram</figcaption></figure></div>
 <h3>Infos pratiques</h3>
 <ul>
@@ -135,8 +136,8 @@ h3{font-family:Lora,serif;font-weight:600;font-size:12.5pt;margin:5mm 0 1.8mm;co
 .f span{font-weight:800;font-size:9.5pt}.f b{font-family:Lora,serif;font-weight:600;font-size:17pt;color:#87601a;line-height:1.15}.f i{font-size:7.4pt;color:#5c4330;font-style:normal;font-weight:700}
 .contact{display:flex;align-items:center;gap:3mm;background:#fffaf0;border:.35mm solid #e6d5b5;border-radius:3mm;padding:2.4mm 3.5mm;margin-bottom:2.4mm}
 .contact .ico{font-size:16pt}.contact b{display:block;font-size:10pt}.contact span{font-size:8pt;color:#5c4330}
-.qrs{display:flex;justify-content:center;gap:8mm;margin:2.5mm 0 0}
-.qrs figure{margin:0;text-align:center}.qrs img{width:25mm;height:25mm;background:#fffdf8;padding:1.5mm;border-radius:2mm;border:.35mm solid #e6d5b5}
+.qrs{display:flex;justify-content:center;gap:5mm;margin:2.5mm 0 0}
+.qrs figure{margin:0;text-align:center}.qrs img{width:23mm;height:23mm;background:#fffdf8;padding:1.5mm;border-radius:2mm;border:.35mm solid #e6d5b5}
 .qrs figcaption{font-family:"Great Vibes",cursive;font-size:14pt;color:#87601a;line-height:1}
 ul{list-style:none;margin:0;padding:0}
 ul li{position:relative;padding-left:4.4mm;font-size:8.8pt;line-height:1.4;margin-bottom:1.5mm}
