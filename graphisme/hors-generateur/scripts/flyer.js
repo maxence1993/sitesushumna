@@ -56,7 +56,7 @@ ${seances.map((t) => `<div class="prix"><span>${t.duree}</span><b>${euros(t.prix
 ${special.map((t) => `<div class="prix pointille"><span>${nomCourt(t.massage)} · ${t.duree}</span><b>${euros(t.prix)}</b></div>`).join('')}
 <h3>Formules 4 massages</h3>
 <div class="formules">${FORMULES.map((f) => `<div class="f"><span>4 × ${f.minutes === 60 ? '1h' : '2h'}</span><b>${euros(f.prix)}</b><i>soit ${euros(f.prix / 4)} le massage</i></div>`).join('')}</div>
-<p class="petit">À utiliser sur 2 mois. Les 4 rendez-vous sont pris ensemble.</p>
+<p class="petit">À utiliser sur 2 mois.</p>
 <h3>Carte cadeau</h3>
 <p class="txt">Offrez un massage : vous choisissez la durée, je prépare la carte avec vous.</p>
 <h3>Parrainage</h3>
