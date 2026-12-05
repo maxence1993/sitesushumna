@@ -97,7 +97,6 @@ ${special.map((t) => `<div class="prix pointille"><span>${nomCourt(t.massage)} �
 <li><b>On échange</b> quelques minutes : vos envies, vos zones de tension, votre santé.</li>
 <li><b>Vous vous installez</b> sur la table, recouvert(e) d’une serviette : seule la zone massée est découverte.</li>
 <li><b>Le massage</b> : pression, rythme, température, vous pouvez tout me dire à tout moment.</li>
-<li><b>Un verre d’eau</b> pour finir en douceur.</li>
 </ol>
 <h3>Comment m’habiller ?</h3>
 <p class="txt">Aucune tenue particulière n’est demandée. Pour un massage à l’huile, vous pouvez être nu(e) si vous le souhaitez, ou garder vos sous-vêtements. Vous êtes recouvert(e) d’une serviette, et votre pudeur est toujours respectée.</p>
