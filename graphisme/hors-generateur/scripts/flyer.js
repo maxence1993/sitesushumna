@@ -75,7 +75,7 @@ ${special.map((t) => `<div class="prix pointille"><span>${nomCourt(t.massage)} �
 <ul>
 <li>Uniquement sur rendez-vous.</li>
 <li>Arrivez 5 minutes avant l’heure du rendez-vous.</li>
-<li>Paiement sur place, à la fin de la séance, uniquement en espèces.</li>
+<li>Paiement sur place, uniquement en espèces.</li>
 <li>Annulation ou changement sans frais en me prévenant au moins 24 h à l’avance.</li>
 </ul>`;
 
