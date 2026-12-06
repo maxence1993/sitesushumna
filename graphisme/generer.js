@@ -666,6 +666,17 @@ PAGES.push(pagePlanning({
   ],
 }));
 
+PAGES.push(pagePlanning({
+  nom: '66-planning-semaine-du-7-decembre', titre: 'Cette semaine', sous: 'Du 7 au 13 décembre, pour réserver votre massage',
+  ferme: 'Lundi, jeudi et samedi : fermé',
+  jours: [
+    { jour: 'Mardi 8 décembre', horaires: '13h45 – 17h30', detail: 'Massage à réserver entre 13h45 et 17h30 (fin du massage avant 17h30).' },
+    { jour: 'Mercredi 9 décembre', horaires: '12h30 – 18h00', detail: 'Massage à réserver entre 12h30 et 18h (fin avant 18h), ou à 21h00.' },
+    { jour: 'Vendredi 11 décembre', horaires: '11h00 – 21h00', detail: 'Massage à réserver entre 11h et 21h (fin du massage avant 21h).' },
+    { jour: 'Dimanche 13 décembre', horaires: '12h00 – 20h00', detail: 'Massage à réserver entre 12h et 20h (fin du massage avant 20h).' },
+  ],
+}));
+
 /* ---------- Carrousels avec photos (4 thèmes) : une seule toile continue, découpée en carrés ----------
    Textes dans carrousels-photos.js, photos dans assets/photos-carrousels/. */
 const CARROUSELS_PHOTOS = require('./carrousels-photos.js');
